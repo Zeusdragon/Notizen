@@ -43,12 +43,12 @@ Implementierung von fmugym um eine Interaktion des Modells mit RL-Agenten zu erm
 	- Test kann auch grafiken erstellen von Temperaturverläufen, Heizleistung, COP und Eismasse
 
 # Schritt 5: Transfer andere FMU 2-3 Wochen
-- [ ] wie viele FMU's will ich machen wie diskret ist die Auflösung 
-- [ ] Welcher Parameter genau soll angeguckt werden 
+- [x] wie viele FMU's will ich machen wie diskret ist die Auflösung 
+- [x] Welcher Parameter genau soll angeguckt werden 
 	- Gibt es Literatur oder eigene Simulation machen und gucken wo die größte Varianz mit der Abtaudynamik im Punkte $P_{el}$ und COP
 	- Erste Tests 
-- [ ] Min und Max wert festlegen [[Design of Experiment]]
-- [ ] gespeichertes Modell auf andere FMU setzen und wieder simulieren 
+- [x] Min und Max wert festlegen [[Design of Experiment]]
+- [x] gespeichertes Modell auf andere FMU setzen und wieder simulieren 
 
 
 

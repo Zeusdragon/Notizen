@@ -26,12 +26,12 @@ Ersetzt den früheren OFAT-Sweep, der ausschließlich den Rippenabstand variiert
 
 Vier Mikro-Parameter, jeweils mit Baseline aus [[Geometrische Parameter]]:
 
-| Parameter | Baseline | Min | Max |
-| --- | --- | --- | --- |
-| fin pitch (Rippenabstand) | 2,2e-3 m | | |
-| fin thickness | 0,2e-3 m | | |
-| SerialTubeDistance | 22e-3 m | | |
-| ParallelTubeDistance | 25,4e-3 m | | |
+| Parameter                 | Baseline  | Min    | Max     |
+| ------------------------- | --------- | ------ | ------- |
+| fin pitch (Rippenabstand) | 2,2e-3 m  | 1,2 mm | 3 mm    |
+| fin thickness             | 0,2e-3 m  | 0,1 mm | 0,3 mm  |
+| SerialTubeDistance        | 22e-3 m   | 20 mm  | 31,5 mm |
+| ParallelTubeDistance      | 25,4e-3 m | 15 mm  | 26 mm   |
 
 > [!todo] Grenzen eintragen
 > Min-/Max-Werte noch ergänzen. Für fin pitch deckte der alte OFAT-Sweep 1,0 – 7,0 mm ab (Baseline 2,2 mm, Charakteristik „um Baseline gut, außerhalb schlecht", Cliff-Anordnung).
